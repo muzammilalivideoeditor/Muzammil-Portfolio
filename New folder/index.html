@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muzammil Ali | Professional Video Editor</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+
+<!-- ================= HERO SECTION ================= -->
+<section id="hero" class="hero-section">
+  <div class="hero-bg">
+    <video autoplay muted loop playsinline poster="hero.jpg">
+      <source src="hero.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="overlay"></div>
+  <div class="container hero-content">
+    <p class="hero-subtitle">Cinematic Visual Storytelling</p>
+    <h1 class="hero-title">Professional Video Editor</h1>
+    <div class="hero-btns">
+      <a href="https://wa.me/923360300272?text=Hi%20I%20saw%20your%20video%20editing%20portfolio" class="btn btn-primary">
+        <i class="fab fa-whatsapp"></i> WhatsApp Me
+      </a>
+      <a href="#reels" class="btn btn-outline"><i class="fas fa-play"></i> Watch Showreel</a>
+    </div>
+    <p class="trust-line">Available for Remote Projects Worldwide</p>
+  </div>
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about" class="fade-up">
+  <h2>About Me</h2>
+  <p class="about-text">
+    I’m <strong>Muzammil Ali</strong>, a professional video editor specializing in
+    cinematic storytelling, reels, and high-conversion video content.
+    I help brands and creators turn raw footage into engaging visuals
+    that capture attention and drive results.
+  </p>
+</section>
+
+<!-- ================= REELS PORTFOLIO ================= -->
+<section id="reels">
+  <h2>Reels Portfolio</h2>
+  <div class="portfolio-grid">
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-aceone.jpg" alt="Ace One Marketing">
+      <h3>Ace One Marketing</h3>
+      <a href="https://drive.google.com/drive/folders/14ys-tAXX6gYt5Gfx5jjkR0SAxZgVExGO" target="_blank">Open Folder</a>
+    </div>
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-clients.jpg" alt="Clients Reels">
+      <h3>Clients Reels</h3>
+      <a href="https://drive.google.com/drive/folders/1AwQc8ft-8HK7hwHa05Dmp--_P3vc8MPl" target="_blank">Open Folder</a>
+    </div>
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-ecoconnect.jpg" alt="Eco Connect">
+      <h3>Eco Connect</h3>
+      <a href="https://drive.google.com/drive/folders/1cUi2MhPnKlwf9utqphZFXl251ULorDtI" target="_blank">Open Folder</a>
+    </div>
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-zamzam.jpg" alt="Zam Zam Restaurant">
+      <h3>Zam Zam Restaurant</h3>
+      <a href="https://drive.google.com/drive/folders/1GXFXdhA8wDRKhg02RfDcdWC6FCEPzZJm" target="_blank">Open Folder</a>
+    </div>
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-onedigit.jpg" alt="One Digit Academy">
+      <h3>One Digit Academy</h3>
+      <a href="https://drive.google.com/drive/folders/1DFDrmC17DbN3btSC-3o12aa4Z8hJXspe" target="_blank">Open Folder</a>
+    </div>
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-wedding.jpg" alt="Wedding">
+      <h3>Wedding</h3>
+      <a href="https://drive.google.com/drive/folders/15Vp2dKXYLceG6zWE9zYQ4u3dZ7omHO83" target="_blank">Open Folder</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= LANDSCAPE VIDEOS ================= -->
+<section id="landscape">
+  <h2>Landscape / Cinematic Videos</h2>
+  <div class="portfolio-grid">
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-realestate.jpg" alt="Real Estate">
+      <h3>Real Estate</h3>
+      <a href="https://drive.google.com/drive/folders/1NPyInd9P7HUNqAdaHFcLsTFeTJcG_QM7" target="_blank">Open Folder</a>
+    </div>
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-ceramic.jpg" alt="World Ceramic">
+      <h3>World Ceramic</h3>
+      <a href="https://drive.google.com/drive/folders/1ZNUt_LKA_3xwzmt46skaphgquVxwwuDl" target="_blank">Open Folder</a>
+    </div>
+
+    <div class="portfolio-card fade-up">
+      <img src="thumb-youtube.jpg" alt="Clients YouTube Videos">
+      <h3>Clients YouTube Videos</h3>
+      <a href="https://drive.google.com/drive/folders/1KU_WEsInngV65R541cUEIqcVLYxOwDZX" target="_blank">Open Folder</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FLOATING CONTACT BUTTON ================= -->
+<div class="floating-contact fade-up">
+  <span class="contact-text">Contact Us</span>
+  <a href="https://wa.me/923360300272" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<script>
+  // Scroll-triggered animation
+  const faders = document.querySelectorAll('.fade-up');
+  const appearOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('fade-up-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, appearOptions);
+  faders.forEach(fader=>{ appearOnScroll.observe(fader); });
+
+  // Preloader remove
+  window.addEventListener('load', () => {
+    document.querySelector('.preloader')?.remove();
+  });
+</script>
+
+</body>
+</html>
